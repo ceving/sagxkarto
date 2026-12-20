@@ -237,6 +237,14 @@ compares the content through the XML export of KeePassXC. It also checks that Ke
 reads what `create` and `generate` write. Repeat it after every update of KeePassXC or
 gokeepasslib.
 
+## License
+
+Saĝkarto is licensed under the GNU Affero General Public License, version 3 only
+([AGPL-3.0-only](LICENSE)). The copy of gokeepasslib in
+[`internal/gokeepasslib`](internal/gokeepasslib), including the changes made to it,
+stays under its MIT license, see
+[`internal/gokeepasslib/LICENSE.md`](internal/gokeepasslib/LICENSE.md).
+
 ## References
 
 - [gokeepasslib][1]

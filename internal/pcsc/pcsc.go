@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 // Package pcsc talks to pcscd directly over its Unix socket, so neither a C
 // compiler nor libpcsclite is needed. It can do only what sagxkarto needs:
 // list readers, connect exclusively, transmit APDUs, disconnect.

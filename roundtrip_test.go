@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 package main
 
 // Checks the interplay with KeePassXC, which serves only as a touchstone here:

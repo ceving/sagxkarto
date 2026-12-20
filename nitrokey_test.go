@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 //go:build nitrokey
 
 // Tests on a real Nitrokey 3. They are only built with

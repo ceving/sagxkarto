@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 // sagxkarto creates KeePassXC databases, generates keys and certificates in
 // them and writes them to the OpenPGP application of a Nitrokey 3.
 //
