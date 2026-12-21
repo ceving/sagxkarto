@@ -19,7 +19,7 @@ import (
 	"strings"
 	"time"
 
-	"codeberg.org/ceving/sagxkarto/internal/pcsc"
+	"github.com/ceving/sagxkarto/internal/pcsc"
 )
 
 // --- BER-TLV ---------------------------------------------------------------
@@ -371,7 +371,7 @@ func writeKey(c card, s status, key *rsa.PrivateKey, cert *x509.Certificate) err
 		return errRefused
 	}
 	if sw != 0x9000 {
-		return fmt.Errorf("Writing the key failed: %04X", sw)
+		return fmt.Errorf("writing the key failed: %04X", sw)
 	}
 	if err := selectCertificate(c); err != nil {
 		return err

@@ -20,13 +20,13 @@ talks to `pcscd` directly through its socket with a minimal internal
 ## Installation
 
 ~~~
-go run codeberg.org/ceving/sagxkarto@latest list
-go run codeberg.org/ceving/sagxkarto@latest create Keys.kdbx
-go run codeberg.org/ceving/sagxkarto@latest generate Keys.kdbx Android/Komenco
-go run codeberg.org/ceving/sagxkarto@latest export Keys.kdbx Android/Komenco
+go run github.com/ceving/sagxkarto@latest list
+go run github.com/ceving/sagxkarto@latest create Keys.kdbx
+go run github.com/ceving/sagxkarto@latest generate Keys.kdbx Android/Komenco
+go run github.com/ceving/sagxkarto@latest export Keys.kdbx Android/Komenco
 ~~~
 
-Or install it once with `go install codeberg.org/ceving/sagxkarto@latest`
+Or install it once with `go install github.com/ceving/sagxkarto@latest`
 and then run `sagxkarto list` and so on.
 
 ## Limitations

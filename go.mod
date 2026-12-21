@@ -1,4 +1,4 @@
-module codeberg.org/ceving/sagxkarto
+module github.com/ceving/sagxkarto
 
 go 1.27.5
 

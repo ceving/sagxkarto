@@ -3,7 +3,7 @@
 // sagxkarto creates KeePassXC databases, generates keys and certificates in
 // them and writes them to the OpenPGP application of a Nitrokey 3.
 //
-//	go run codeberg.org/ceving/sagxkarto@latest
+//	go run github.com/ceving/sagxkarto@latest
 package main
 
 import (
