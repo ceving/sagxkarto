@@ -12,11 +12,10 @@ version by themselves. The database must be on a file system that supports
 `O_TMPFILE`, which ext4, Btrfs, XFS and tmpfs do, but FAT does not. `list` and
 `export` also need a running `pcscd` and, of course, a Nitrokey 3.
 
-Saĝkarto does not need cgo. It uses an internal
-[patched](internal/gokeepasslib) version of [gokeepasslib][1] to read
-and write KDBX files. It generates keys and certificates with the Go
-standard library and talks to `pcscd` directly through its socket with
-a minimal internal [client](internal/pcsc).
+Saĝkarto does not need cgo. It uses [gokeepasslib][1] (3.7.2 or later) to read and
+write KDBX files. It generates keys and certificates with the Go standard library and
+talks to `pcscd` directly through its socket with a minimal internal
+[client](internal/pcsc).
 
 ## Installation
 
@@ -193,16 +192,6 @@ apksigner -J-enable-native-access=ALL-UNNAMED verify --print-certs signed.apk
 
 ## Built-in libraries
 
-`go run` with an address refuses modules whose `go.mod` contains `replace`. Modified
-libraries are therefore copied to [`internal/`](internal).
-
-[`internal/gokeepasslib`](internal/gokeepasslib) is gokeepasslib
-(github.com/tobischo/gokeepasslib, MIT license) with three changes, see
-[`internal/gokeepasslib/ORIGIN.md`](internal/gokeepasslib/ORIGIN.md): Argon2id, a fix
-for a bug that made KeePassXC read new attachments in KDBX 3.1 as empty, and a fix for
-attachments in KDBX 4 that were read back wrong if they happened to be valid base64.
-Once upstream contains all of them, the regular dependency replaces the copy.
-
 [`internal/pcsc`](internal/pcsc) is a small client of its own for `pcscd`. The
 well-known pure-Go library go-libpcsclite knows only protocols 4.3 and 4.4; `pcscd` 2.3
 from Debian 13 insists on 4.5. The alternative github.com/ebfe/scard would need cgo and
@@ -240,10 +229,7 @@ gokeepasslib.
 ## License
 
 Saĝkarto is licensed under the GNU Affero General Public License, version 3 only
-([AGPL-3.0-only](LICENSE)). The copy of gokeepasslib in
-[`internal/gokeepasslib`](internal/gokeepasslib), including the changes made to it,
-stays under its MIT license, see
-[`internal/gokeepasslib/LICENSE.md`](internal/gokeepasslib/LICENSE.md).
+([AGPL-3.0-only](LICENSE)).
 
 ## References
 

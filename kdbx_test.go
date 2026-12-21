@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	kp "codeberg.org/ceving/sagxkarto/internal/gokeepasslib"
+	kp "github.com/tobischo/gokeepasslib/v3"
 )
 
 var cheap = argon2id{mebibytes: 1, iterations: 1, threads: 1}

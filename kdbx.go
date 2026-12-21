@@ -18,8 +18,8 @@ import (
 	"strings"
 	"time"
 
-	kp "codeberg.org/ceving/sagxkarto/internal/gokeepasslib"
-	w "codeberg.org/ceving/sagxkarto/internal/gokeepasslib/wrappers"
+	kp "github.com/tobischo/gokeepasslib/v3"
+	w "github.com/tobischo/gokeepasslib/v3/wrappers"
 	"golang.org/x/sys/unix"
 )
 
